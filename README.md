@@ -10,7 +10,7 @@ instructions, and keep favorite recipes saved on the device.
 - Search meals by name, with a clear no-results state.
 - Open full recipe details, including area, ingredients, measures, and method.
 - Save and remove favorites; saved recipes persist using `shared_preferences`.
-- Three-tab bottom navigation for Explore, Search, and Saved.
+- Three-tab bottom navigation for Home, Search, and Favorites.
 - Loading, retry, and readable error states for network requests.
 - About page and a custom forest-green, saffron, and cream theme.
 
@@ -57,7 +57,7 @@ lib/
   theme.dart
 test/
   models_test.dart
-    widget_test.dart
+  widget_test.dart
 ```
 
 All network calls are in `MealApi`. `Category` and `Meal` parse API JSON into
@@ -79,16 +79,14 @@ See the [TheMealDB API guide](https://themealdb.com/docs_api_guide.php).
 
 ## Personalize before submission
 
-1. The About screen is personalized with the name **Naresh Barsaula**. Add your
-   student ID in `lib/screens/about_screen.dart`.
+1. The About screen shows **Naresh Barsaula** (student ID **2024991189**).
 2. Replace the profile icon there with your own photo asset if you want to show
    a photo.
 3. Flutter version used: **Flutter 3.50.2, Dart 3.14.2.**
 4. Run the app and add at least three genuine emulator screenshots to this
    README (Explore, recipe details, and Saved are suggested).
 
-The remaining submission items are your student ID and three emulator
-screenshots. Do not submit while these personalization items are still pending.
+Three emulator screenshots are still needed before submission.
 
 ## Tests
 

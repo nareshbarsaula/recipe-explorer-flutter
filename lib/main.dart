@@ -153,7 +153,7 @@ class _AppShellState extends State<AppShell> {
         destinations: const [
           NavigationDestination(
             icon: Icon(Icons.grid_view_rounded),
-            label: 'Explore',
+            label: 'Home',
           ),
           NavigationDestination(
             icon: Icon(Icons.search_rounded),
@@ -162,7 +162,7 @@ class _AppShellState extends State<AppShell> {
           NavigationDestination(
             icon: Icon(Icons.favorite_border_rounded),
             selectedIcon: Icon(Icons.favorite_rounded),
-            label: 'Saved',
+            label: 'Favorites',
           ),
         ],
       ),

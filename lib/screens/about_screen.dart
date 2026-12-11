@@ -47,7 +47,7 @@ class AboutScreen extends StatelessWidget {
                   padding: EdgeInsets.all(20),
                   child: Column(
                     children: [
-                      const _StudentInfo(
+                      _StudentInfo(
                         label: 'Student name',
                         value: 'Naresh Barsaula',
                       ),

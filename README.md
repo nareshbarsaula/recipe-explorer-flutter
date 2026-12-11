@@ -56,8 +56,12 @@ lib/
     meal_card.dart
   theme.dart
 test/
+  favorites_storage_test.dart
+  home_screen_retry_test.dart
   models_test.dart
   widget_test.dart
+screenshots/
+  home.png
 ```
 
 All network calls are in `MealApi`. `Category` and `Meal` parse API JSON into
@@ -82,10 +86,15 @@ See the [TheMealDB API guide](https://themealdb.com/docs_api_guide.php).
 1. The About screen shows **Naresh Barsaula** (student ID **2024991189**).
 2. The About screen uses your profile photo from `assets/images/`.
 3. Flutter version used: **Flutter 3.50.2, Dart 3.14.2.**
-4. Run the app and add at least three genuine emulator screenshots to this
-   README (Explore, recipe details, and Saved are suggested).
 
-Three emulator screenshots are still needed before submission.
+## Emulator screenshot
+
+Home screen, captured from the Android emulator:
+
+![Saffron Table home screen](screenshots/home.png)
+
+The recipe-details and Favorites screenshots are still needed for the
+three-screenshot submission requirement.
 
 ## Tests
 

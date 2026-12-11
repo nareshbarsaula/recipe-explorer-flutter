@@ -28,6 +28,7 @@ void main() {
 
     expect(loadedFavorites, hasLength(1));
     expect(loadedFavorites.single.id, savedMeal.id);
-    expect(loadedFavorites.single.ingredients.single.label, '3/4 cup soy sauce');
+    expect(
+        loadedFavorites.single.ingredients.single.label, '3/4 cup soy sauce');
   });
 }

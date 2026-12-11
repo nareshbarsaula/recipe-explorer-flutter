@@ -18,35 +18,19 @@ No optional extensions are included.
 
 ## Requirements
 
-- Flutter 3.27 or newer
+- Flutter 3.50.2 (Dart 3.14.2)
 - An Android or iOS emulator (or a connected device)
 - Internet access for TheMealDB
 
-The project source was prepared in an environment without the Flutter SDK, so
-the platform runner folders (`android/` and `ios/`) still need to be generated
-on a machine with Flutter installed:
-
-```sh
-flutter create --platforms=android,ios --project-name saffron_table .
-```
-
-Keep the existing `lib/` files and `pubspec.yaml` if the Flutter tool asks how
-to handle existing files. Add this permission above `<application>` in
-`android/app/src/main/AndroidManifest.xml`:
-
-```xml
-<uses-permission android:name="android.permission.INTERNET" />
-```
-
-Then fetch packages and run the app:
+The Android and iOS runner folders are included. Internet access is enabled in
+the Android manifest. Fetch packages and run the app:
 
 ```sh
 flutter pub get
 flutter run
 ```
 
-For the launcher label, set Android's `android:label` and iOS's
-`CFBundleDisplayName` to **Saffron Table** in the generated platform files.
+The launcher label is set to **Saffron Table** on Android and iOS.
 
 ## Project layout
 
@@ -73,6 +57,7 @@ lib/
   theme.dart
 test/
   models_test.dart
+    widget_test.dart
 ```
 
 All network calls are in `MealApi`. `Category` and `Meal` parse API JSON into
@@ -94,15 +79,16 @@ See the [TheMealDB API guide](https://themealdb.com/docs_api_guide.php).
 
 ## Personalize before submission
 
-1. Replace the name and student-ID placeholders in `lib/screens/about_screen.dart`.
-2. Replace the profile icon there with your own photo asset.
-3. Record the output of `flutter --version` here: **Not recorded yet.**
+1. The About screen is personalized with the name **Naresh Barsaula**. Add your
+   student ID in `lib/screens/about_screen.dart`.
+2. Replace the profile icon there with your own photo asset if you want to show
+   a photo.
+3. Flutter version used: **Flutter 3.50.2, Dart 3.14.2.**
 4. Run the app and add at least three genuine emulator screenshots to this
    README (Explore, recipe details, and Saved are suggested).
 
-The Android/iOS project setup and screenshots cannot be completed until Flutter
-is available and the app has been run on an emulator. Do not submit while these
-personalization steps are still pending.
+The remaining submission items are your student ID and three emulator
+screenshots. Do not submit while these personalization items are still pending.
 
 ## Tests
 

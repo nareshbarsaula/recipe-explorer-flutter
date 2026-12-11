@@ -47,7 +47,10 @@ class AboutScreen extends StatelessWidget {
                   padding: EdgeInsets.all(20),
                   child: Column(
                     children: [
-                      _StudentInfo(label: 'Student name', value: 'Add your name'),
+                      const _StudentInfo(
+                        label: 'Student name',
+                        value: 'Naresh Barsaula',
+                      ),
                       Divider(height: 24),
                       _StudentInfo(label: 'Student ID', value: 'Add your ID'),
                     ],
@@ -56,7 +59,7 @@ class AboutScreen extends StatelessWidget {
               ),
               const SizedBox(height: 14),
               const Text(
-                'Update this screen with your own photo, name, and student ID before submitting.',
+                'Add your student ID before submitting. Replace this profile icon with a photo if you would like.',
                 textAlign: TextAlign.center,
                 style: TextStyle(color: Colors.black54, height: 1.45),
               ),

@@ -3,6 +3,8 @@
 *.log
 *.pyc
 *.swp
+*.iml
+.idea/
 .DS_Store
 .buildlog/
 .history

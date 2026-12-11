@@ -9,6 +9,7 @@ instructions, and keep favorite recipes saved on the device.
 - Browse TheMealDB categories and meals in each category.
 - Search meals by name, with a clear no-results state.
 - Open full recipe details, including area, ingredients, measures, and method.
+- Copy a recipe's measured ingredients to the clipboard.
 - Save and remove favorites; saved recipes persist using `shared_preferences`.
 - Three-tab bottom navigation for Home, Search, and Favorites.
 - Loading, retry, and readable error states for network requests.
@@ -59,6 +60,7 @@ test/
   favorites_storage_test.dart
   home_screen_retry_test.dart
   models_test.dart
+  meal_detail_copy_ingredients_test.dart
   widget_test.dart
 screenshots/
   home.png

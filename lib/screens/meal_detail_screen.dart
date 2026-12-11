@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
 
 import '../models/meal.dart';
 import '../services/meal_api.dart';
@@ -73,7 +74,9 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
-            _isFavorite! ? 'Saved to your recipes' : 'Removed from saved recipes',
+            _isFavorite!
+                ? 'Saved to your recipes'
+                : 'Removed from saved recipes',
           ),
           duration: const Duration(seconds: 2),
         ),
@@ -84,6 +87,26 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text('Could not update favorites. $error'),
+          backgroundColor: Theme.of(context).colorScheme.error,
+        ),
+      );
+    }
+  }
+
+  Future<void> _copyIngredients(Meal meal) async {
+    final text =
+        meal.ingredients.map((ingredient) => ingredient.label).join('\n');
+    try {
+      await Clipboard.setData(ClipboardData(text: text));
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Ingredients copied to clipboard')),
+      );
+    } catch (error) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text('Could not copy ingredients. $error'),
           backgroundColor: Theme.of(context).colorScheme.error,
         ),
       );
@@ -180,7 +203,18 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                   ],
                 ),
                 const SizedBox(height: 28),
-                _sectionTitle(context, 'Ingredients'),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    _sectionTitle(context, 'Ingredients'),
+                    if (meal.ingredients.isNotEmpty)
+                      TextButton.icon(
+                        onPressed: () => _copyIngredients(meal),
+                        icon: const Icon(Icons.copy_rounded),
+                        label: const Text('Copy ingredients'),
+                      ),
+                  ],
+                ),
                 const SizedBox(height: 12),
                 if (meal.ingredients.isEmpty)
                   const Text('Ingredient details are not available.')

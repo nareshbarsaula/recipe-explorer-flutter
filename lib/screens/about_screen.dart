@@ -21,10 +21,11 @@ class AboutScreen extends StatelessWidget {
                   color: Color(0xFFE9EFE8),
                   shape: BoxShape.circle,
                 ),
-                child: const Icon(
-                  Icons.person_rounded,
-                  size: 76,
-                  color: leafGreen,
+                clipBehavior: Clip.antiAlias,
+                child: Image.asset(
+                  'assets/images/11501090-8be4-4f7f-880b-7fff3c2d3e00.jpeg',
+                  fit: BoxFit.cover,
+                  semanticLabel: 'Naresh Barsaula',
                 ),
               ),
               const SizedBox(height: 22),
@@ -62,7 +63,7 @@ class AboutScreen extends StatelessWidget {
               ),
               const SizedBox(height: 14),
               const Text(
-                'Replace this profile icon with a photo if you would like.',
+                'Recipe explorer made with Flutter.',
                 textAlign: TextAlign.center,
                 style: TextStyle(color: Colors.black54, height: 1.45),
               ),

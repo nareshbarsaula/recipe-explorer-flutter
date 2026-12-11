@@ -80,8 +80,7 @@ See the [TheMealDB API guide](https://themealdb.com/docs_api_guide.php).
 ## Personalize before submission
 
 1. The About screen shows **Naresh Barsaula** (student ID **2024991189**).
-2. Replace the profile icon there with your own photo asset if you want to show
-   a photo.
+2. The About screen uses your profile photo from `assets/images/`.
 3. Flutter version used: **Flutter 3.50.2, Dart 3.14.2.**
 4. Run the app and add at least three genuine emulator screenshots to this
    README (Explore, recipe details, and Saved are suggested).

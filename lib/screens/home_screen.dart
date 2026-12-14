@@ -107,7 +107,15 @@ class _HomeScreenState extends State<HomeScreen> {
                   IconButton.filledTonal(
                     onPressed: widget.onOpenAbout,
                     tooltip: 'About this app',
-                    icon: const Icon(Icons.person_outline_rounded),
+                    icon: ClipOval(
+                      child: Image.asset(
+                        'assets/images/11501090-8be4-4f7f-880b-7fff3c2d3e00.jpeg',
+                        width: 40,
+                        height: 40,
+                        fit: BoxFit.cover,
+                        semanticLabel: 'Profile photo',
+                      ),
+                    ),
                   ),
                 ],
               ),

@@ -1,7 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../models/meal.dart';
-import '../theme.dart';
 import 'app_network_image.dart';
 
 class MealCard extends StatelessWidget {
@@ -36,7 +35,7 @@ class MealCard extends StatelessWidget {
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
                 style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                      color: inkGreen,
+                      color: Colors.teal,
                       fontWeight: FontWeight.w700,
                       height: 1.2,
                     ),

@@ -34,10 +34,10 @@ class AppNetworkImage extends StatelessWidget {
 
   Widget _placeholder({Widget? child}) {
     return Container(
-      color: const Color(0xFFEDE7DA),
+      color: const Color(0xFFE0F2F1),
       child: child ??
           const Center(
-            child: Icon(Icons.restaurant_rounded, color: Color(0xFF9B927E)),
+            child: Icon(Icons.restaurant_rounded, color: Colors.teal),
           ),
     );
   }

@@ -1,7 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../theme.dart';
-
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
@@ -18,7 +16,7 @@ class AboutScreen extends StatelessWidget {
                 width: 132,
                 height: 132,
                 decoration: const BoxDecoration(
-                  color: Color(0xFFE9EFE8),
+                  color: Color(0xFFE0F2F1),
                   shape: BoxShape.circle,
                 ),
                 clipBehavior: Clip.antiAlias,
@@ -32,7 +30,7 @@ class AboutScreen extends StatelessWidget {
               Text(
                 'Saffron Table',
                 style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                      color: inkGreen,
+                      color: Colors.teal,
                       fontWeight: FontWeight.w800,
                     ),
               ),

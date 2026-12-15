@@ -1,7 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../theme.dart';
-
 class AppStateView extends StatelessWidget {
   const AppStateView({
     required this.icon,
@@ -30,17 +28,17 @@ class AppStateView extends StatelessWidget {
               width: 76,
               height: 76,
               decoration: const BoxDecoration(
-                color: softRose,
+                color: Color(0xFFE0F2F1),
                 shape: BoxShape.circle,
               ),
-              child: Icon(icon, size: 34, color: inkGreen),
+              child: Icon(icon, size: 34, color: Colors.teal),
             ),
             const SizedBox(height: 20),
             Text(
               title,
               textAlign: TextAlign.center,
               style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                    color: inkGreen,
+                    color: Colors.teal,
                     fontWeight: FontWeight.w700,
                   ),
             ),

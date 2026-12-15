@@ -4,7 +4,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../models/meal.dart';
 import '../services/meal_api.dart';
-import '../theme.dart';
 import '../widgets/app_state_view.dart';
 import '../widgets/meal_card.dart';
 
@@ -93,7 +92,7 @@ class _SearchScreenState extends State<SearchScreen> {
             child: Text(
               'What sounds\ngood today?',
               style: TextStyle(
-                color: inkGreen,
+                color: Colors.teal,
                 fontSize: 29,
                 fontWeight: FontWeight.w800,
                 height: 1.1,
@@ -165,8 +164,7 @@ class _SearchScreenState extends State<SearchScreen> {
                                   final meal = _meals[index];
                                   return MealCard(
                                     meal: meal,
-                                    onTap: () =>
-                                        widget.onMealSelected(meal),
+                                    onTap: () => widget.onMealSelected(meal),
                                   );
                                 },
                               ),

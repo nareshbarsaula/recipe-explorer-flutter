@@ -3,7 +3,6 @@ import 'package:flutter/services.dart';
 
 import '../models/meal.dart';
 import '../services/meal_api.dart';
-import '../theme.dart';
 import '../widgets/app_network_image.dart';
 import '../widgets/app_state_view.dart';
 
@@ -136,7 +135,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
         SliverAppBar(
           pinned: true,
           expandedHeight: 310,
-          backgroundColor: warmCream,
+          backgroundColor: const Color(0xFFF3FAF9),
           leading: Padding(
             padding: const EdgeInsets.all(7),
             child: CircleAvatar(
@@ -144,7 +143,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
               child: IconButton(
                 tooltip: 'Go back',
                 onPressed: () => Navigator.of(context).pop(),
-                icon: const Icon(Icons.arrow_back_rounded, color: inkGreen),
+                icon: const Icon(Icons.arrow_back_rounded, color: Colors.teal),
               ),
             ),
           ),
@@ -168,7 +167,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                           _isFavorite == true
                               ? Icons.favorite_rounded
                               : Icons.favorite_border_rounded,
-                          color: _isFavorite == true ? Colors.red : inkGreen,
+                          color: Colors.teal,
                         ),
                 ),
               ),
@@ -187,7 +186,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                 Text(
                   meal.name,
                   style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                        color: inkGreen,
+                        color: Colors.teal,
                         fontWeight: FontWeight.w800,
                       ),
                 ),
@@ -230,7 +229,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                             child: Icon(
                               Icons.circle,
                               size: 7,
-                              color: saffron,
+                              color: Colors.teal,
                             ),
                           ),
                           const SizedBox(width: 11),
@@ -265,7 +264,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
     return Text(
       title,
       style: Theme.of(context).textTheme.titleLarge?.copyWith(
-            color: inkGreen,
+            color: Colors.teal,
             fontWeight: FontWeight.w800,
           ),
     );
@@ -281,9 +280,9 @@ class _InfoChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Chip(
-      avatar: Icon(icon, size: 16, color: inkGreen),
+      avatar: Icon(icon, size: 16, color: Colors.teal),
       label: Text(label),
-      backgroundColor: const Color(0xFFE9EFE8),
+      backgroundColor: const Color(0xFFE0F2F1),
       side: BorderSide.none,
     );
   }

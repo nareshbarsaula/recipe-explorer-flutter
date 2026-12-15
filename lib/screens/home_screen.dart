@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../models/category.dart';
 import '../models/meal.dart';
 import '../services/meal_api.dart';
-import '../theme.dart';
+
 import '../widgets/app_network_image.dart';
 import '../widgets/app_state_view.dart';
 import 'meal_list_screen.dart';
@@ -85,7 +85,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         Text(
                           'SAFFRON TABLE',
                           style: TextStyle(
-                            color: leafGreen,
+                            color: Colors.teal,
                             fontSize: 11,
                             fontWeight: FontWeight.w800,
                             letterSpacing: 2,
@@ -95,7 +95,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         Text(
                           'Find your next\nfavorite meal.',
                           style: TextStyle(
-                            color: inkGreen,
+                            color: Colors.teal,
                             fontSize: 29,
                             fontWeight: FontWeight.w800,
                             height: 1.1,
@@ -126,7 +126,7 @@ class _HomeScreenState extends State<HomeScreen> {
               margin: const EdgeInsets.fromLTRB(20, 20, 20, 26),
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
-                color: inkGreen,
+                color: Colors.teal,
                 borderRadius: BorderRadius.circular(24),
               ),
               child: const Row(
@@ -137,7 +137,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       children: [
                         Text(
                           'A little inspiration',
-                          style: TextStyle(color: Color(0xFFD8E5D7)),
+                          style: TextStyle(color: Color(0xFFB2DFDB)),
                         ),
                         SizedBox(height: 7),
                         Text(
@@ -155,7 +155,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   Icon(
                     Icons.local_dining_rounded,
                     size: 52,
-                    color: saffron,
+                    color: Colors.teal,
                   ),
                 ],
               ),
@@ -172,7 +172,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       style: TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.w800,
-                        color: inkGreen,
+                        color: Colors.teal,
                       ),
                     ),
                   ),
@@ -269,7 +269,7 @@ class _CategoryCard extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                      color: inkGreen,
+                      color: Colors.teal,
                       fontWeight: FontWeight.w700,
                     ),
               ),
